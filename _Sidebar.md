@@ -1,4 +1,4 @@
-## [Week 1](./week1)
+## [Week 1](./Week-1)
 
 -   [Concept](https://github.com/jornveltrop/blok-tech/wiki/Concept)
 -   [Job Stories](https://github.com/jornveltrop/blok-tech/wiki/Job_Stories)
@@ -7,7 +7,7 @@
 -   [Design](https://github.com/jornveltrop/blok-tech/wiki/Design)
 -   [Codeplan](https://github.com/jornveltrop/blok-tech/wiki/Codeplan)
 
-## [Week 2](/week2.md)
+## [Week 2](./Week-2)
 
 -   [Documentation](https://github.com/jornveltrop/blok-tech/wiki/Documentation)
 -   [Version Control](https://github.com/jornveltrop/blok-tech/wiki/Version_Control)
@@ -17,16 +17,16 @@
 -   [Coding standards](https://github.com/jornveltrop/blok-tech/wiki/Coding_standards)
 -   [Deployment](https://github.com/jornveltrop/blok-tech/wiki/Deployment)
 
-## [Week 3](/week3.md)
+## [Week 3](./Week-3)
 
 -   [Templating engine](https://github.com/jornveltrop/blok-tech/wiki/Templating_engine)
 -   [Database structure](https://github.com/jornveltrop/blok-tech/wiki/Database_structure)
 
-## [Week 4](/week4.md)
+## [Week 4](./Week-4)
 
 -   [Progressive Enhancement](https://github.com/jornveltrop/blok-tech/wiki/Progressive_Enhancement)
 
-## [Week 3](/week3.md)
+## [Week 5](./Week-5)
 
 -   [Data Structures: Objects and Arrays](https://github.com/jornveltrop/blok-tech/wiki/Data_Structures%3A_Objects_and_Arrays)
 -   [JavaScript and the Browser](https://github.com/jornveltrop/blok-tech/wiki/JavaScript_and_the_Browser)
