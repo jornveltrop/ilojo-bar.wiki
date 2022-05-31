@@ -1,4 +1,4 @@
-## [Week 1](./week1.md)
+## [Week 1](./week1)
 
 -   [Concept](https://github.com/jornveltrop/blok-tech/wiki/Concept)
 -   [Job Stories](https://github.com/jornveltrop/blok-tech/wiki/Job_Stories)
