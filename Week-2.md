@@ -1,50 +1,23 @@
-## Git
+## Stand-up Joost
+Aan het begin van de week hadden we de eerste stand-up. Samen in een online call met Joost hebben we de stand van zaken besproken. Er waren wat probleempjes met het 3D model. Joost gaf de tip zolang dit nog niet werkt een goede fallback als tijdelijke oplossing te gebruiken. Het blijft tenslotte een prototype. Deze fallbacks heb overigens sowieso nodig bij 3D modellen. 
 
-Het tussentijds opslaan van je werk is handig. Designers en codeurs proberen namelijk constant dingen uit. Soms kan dat nog wel eens fout gaan en dan is het fijn om een back-up te hebben.
+Joost concludeerde dat we erg soepel en vlot begonnen waren met een plan. 
 
-[**Git**](https://git-scm.com/) regelt dit door version control. Met Git maak je makkelijk een snapshot van je huidige werk, om later (als dat nodig is) een vorige versie terug te kunnen halen.
+## API werkt
+Na de stand-up probeerde ik nogmaals de API werkend te krijgen. Nogmaals de uitleg op de site van Prismic lezen, bracht de oplossing.
 
-## GitHub
+Vervolgens kon ik de server & templating code schrijven, zodat alle routes de juiste data binnen kregen.
 
-Codeurs die hun projecten openbaar willen maken voor andere, zodat andere codeurs daar op verder kunnen bouwen _(open source)_, gebruiken hier vaak [GitHub](https://github.com/) voor. Op dit platform komen al deze projecten samen, elk in een eigen repository.
+### Templating engine
+Helaas moest ik concluderen dat Handlebars als templating engine niet goed combineert met Prismic. Ik heb daarom, na het mergen met Jeany haar code, Handlebars vervangen met EJS. 
 
-## Oefening baart git kunst
+Uiteindelijk is dat goed gekomen en werkt Prismic nu soepel.
 
-Om Git & Github beter te begrijpen heb ik wat research en oefeningen gedaan:
+## Documentatie
 
-- [Git Book](https://git-scm.com/book/en/v2)
-- [GitHub Flow](https://guides.github.com/introduction/flow/)
-- [Git course by Katacoda](https://www.katacoda.com/courses/git)
-- [Git tips](https://github.com/git-tips/tips)
+Dinsdag Documentatie dag! Deze week dan tenminste. Het was een iets minder productieve dag door te weinig nachtrust. 
 
-## Git strategie
+Documentatie blijft een mentaal obstakel, maar zoals je leest. Heb ik mij daar overheen kunnen zetten.
 
-Na deze theorie en oefeningen ben ik tot de volgende **Git strategie** gekomen:
-
-- Ik gebruik Git binnen de terminal van mijn [gekozen text editor][1]: Visual Studio Code
-- Commit omschrijvingen hebben altijd een duidelijk onderwerp en beginnen met een hoofdletter
-- Ik maak voor nu geen branches, aangezien ik alleen aan dezelfde feature zal werken.
-Zodra ik een extra gecompliceerde functie maak zal dit wellicht wel een branch worden
-
-### Stappenplan van versie opslaan
-
-1. Voeg alle veranderingen toe aan de _commit_
-
-    ```git
-    git add .
-    ```
-
-1. Bevestig de _commit_ met een duidelijke beschrijving
-
-    ```git
-    git commit -m "Duidelijke beschrijving"
-    ```
-
-1. Stuur de _commit_ door naar Git
-
-    ```git
-    git push
-    ```
-
-<!-- Links -->
-[1]: https://github.com/jornveltrop/blok-tech/wiki/Text_Editor
+## Design
+Yes!

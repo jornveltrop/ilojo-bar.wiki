@@ -1,50 +1,72 @@
-## Git
+## Briefing opdrachtgever
 
-Het tussentijds opslaan van je werk is handig. Designers en codeurs proberen namelijk constant dingen uit. Soms kan dat nog wel eens fout gaan en dan is het fijn om een back-up te hebben.
+Meteen op de eerste dag van het project hadden we een online video-call met de opdrachtgever. Dat is Femke van Zeijl namens Legacy1995. Legacy1995 houdt zich bezig met de geschiedenis en omgeving van Nigeria.
 
-[**Git**](https://git-scm.com/) regelt dit door version control. Met Git maak je makkelijk een snapshot van je huidige werk, om later (als dat nodig is) een vorige versie terug te kunnen halen.
+Femke had een duidelijk verhaal en wist goed wat ze wilde. Samen met de andere project-nerds hadden we van te voren een lijst met vragen voor Femke opgesteld. We hebben hierdoor een duidelijk en goed beeld gekregen van de verwachtingen en doelen van dit project. Dit hebben Jeany en ik als duo in dit project verwerkt in een [debriefing](https://github.com/JeanyDeVries/ilojo-bar#week-1---debriefing).
 
-## GitHub
+Deze briefing heeft Sophie samen met de overige briefings van de andere duo's opgestuurd naar Femke. Femke heeft deze doorgelezen en had hier niks op aan te merken. Geslaagde eerste communicatie met de opdrachtgever dus!
 
-Codeurs die hun projecten openbaar willen maken voor andere, zodat andere codeurs daar op verder kunnen bouwen _(open source)_, gebruiken hier vaak [GitHub](https://github.com/) voor. Op dit platform komen al deze projecten samen, elk in een eigen repository.
+## User stories & concept
 
-## Oefening baart git kunst
+Vervolgens hebben Jeany en ik gekeken naar de verschillende [User Stories](https://github.com/JeanyDeVries/ilojo-bar#user-stories) en overlegd aan welke we willen werken. Op basis daarvan zijn we gaan brainstormen en schetsen aan een eerste snelle opzet voor een eerste prototype:
 
-Om Git & Github beter te begrijpen heb ik wat research en oefeningen gedaan:
+<img src="./images/schets_pt1.jpg" width="70%" >
 
-- [Git Book](https://git-scm.com/book/en/v2)
-- [GitHub Flow](https://guides.github.com/introduction/flow/)
-- [Git course by Katacoda](https://www.katacoda.com/courses/git)
-- [Git tips](https://github.com/git-tips/tips)
+Deze snelle schets en wat inspiratie online samen met Jeany hebben geleidt tot een interessant eerste concept.
 
-## Git strategie
+## Taakverdeling
 
-Na deze theorie en oefeningen ben ik tot de volgende **Git strategie** gekomen:
+Tijdens dit project hebben Jeany en ik Trello gebruikt om de taken in bij te houden. Na het ontwikkelen van het eerste concept zijn we de taken gaan verdelen. Dit ging heel soepel. In deze eerste fase waren 2 elementen belangrijk: 
 
-- Ik gebruik Git binnen de terminal van mijn [gekozen text editor][1]: Visual Studio Code
-- Commit omschrijvingen hebben altijd een duidelijk onderwerp en beginnen met een hoofdletter
-- Ik maak voor nu geen branches, aangezien ik alleen aan dezelfde feature zal werken.
-Zodra ik een extra gecompliceerde functie maak zal dit wellicht wel een branch worden
+1. Het 3D model op de homepage. <br>
+Daar wilde Jeany wel aan werken.
 
-### Stappenplan van versie opslaan
+2. De data die opgehaald moet worden uit een Headless CMS. <br>
+Daar wilde ik aan gaan werken.
 
-1. Voeg alle veranderingen toe aan de _commit_
+## Data & API
 
-    ```git
-    git add .
-    ```
+Zoals besproken met Femke ontvingen we al snel de content (data) voor de site. Ik vind het erg fijn dat Femke zo erg betrokken is met dit project en snel kan schakelen.
 
-1. Bevestig de _commit_ met een duidelijke beschrijving
+Toen de content eenmaal binnen was heb ik deze in het Headless CMS Prismic.io verwerkt. In Prismic kun je op een gebruiksvriendelijke manier de data beheren. Deze wordt vervolgens als een API weer opgehaald. Dit is erg fijn werken, aangezien de opdrachtgever zo zelf tekstuele aanpassingen kan doen.
 
-    ```git
-    git commit -m "Duidelijke beschrijving"
-    ```
+Het inrichten van de content ging na wat overleg met Joost erg goed. Zo heb ik documenten aan kunnen maken met een logische data structuur:
 
-1. Stuur de _commit_ door naar Git
+**homepage** ~ *type: homepage (single)*
 
-    ```git
-    git push
-    ```
+* UID ~ *type: UID*
+* Title ~ *type: Title*
+* Logo ~ *type: Image*
+* Subtitle ~ *type: Rich text*
+* Button ~ *type: Link*
 
-<!-- Links -->
-[1]: https://github.com/jornveltrop/blok-tech/wiki/Text_Editor
+**discover** ~ *type: discover (single)*
+
+* UID ~ *type: UID*
+* Title ~ *type: Title*
+* Stories ~ *type: Content relationship*
+
+**story** ~ *type: story (repeatable)*
+
+* UID ~ *type: UID*
+* id ~ *type: Number*
+* Title ~ *type: Title*
+* Button ~ *type: Link*
+* Header image ~ *type: Image*
+* Content ~ *type: Rich Text*
+
+
+### API probleempje
+
+Na alle data in gevoerd te hebben in het CMS, lukte het mij helaas niet meteen om deze met de API op te halen. Volgende week nog eens proberen.
+
+
+## Conclusie week 1
+
+Al met al een goede start met duidelijkheid en betrokkenheid van de opdrachtgever. Dit werkt erg fijn, want zo kun je meteen van start. 
+
+De samenwerking met Jeany verliep goed, door Trello en overleggen hebben we de taken kunnen verdelen en hebben we goede eerste stappen kunnen maken.
+
+Het enige puntje is de API die nog niet werkt, maar dat zal vast goed komen :)
+
+Dan is de eerste week alweer voorbij, door de vrije donderdag en vrijdag naar aanleiding van Hemelvaart.

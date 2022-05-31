@@ -34,6 +34,6 @@
 -   [Handling Events](https://github.com/jornveltrop/blok-tech/wiki/Handling_Events)
 -   [HTTP and Forms](https://github.com/jornveltrop/blok-tech/wiki/HTTP_and_Forms)
 
-## [Reflectie](/reflectie)
+## [Reflectie](./Reflectie)
 
 -   [Feedback](https://github.com/jornveltrop/blok-tech/wiki/Feedback)
