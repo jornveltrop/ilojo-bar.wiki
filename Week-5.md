@@ -1,50 +1,22 @@
-## Git
+## Stand-up Joost
+Joost vertelde in deze stand-up wat administratieve zaken die gedaan moeten worden voor de afronding van de Meesterproef.
+Over hoe het precies zit met de product biografie en reflectie. Ook vertelde Joost om nog eens goed te kijken naar de zero state van de applicatie. Is het duidelijk genoeg? Daar zullen we in de laatste dagen nog naar kijken.
 
-Het tussentijds opslaan van je werk is handig. Designers en codeurs proberen namelijk constant dingen uit. Soms kan dat nog wel eens fout gaan en dan is het fijn om een back-up te hebben.
+## Performance & Progressive Enhancement
+Maandag ben ik tot laat op school gebleven om de performance te optimaliseren. Ook ben ik gaan werken aan PE (Progressive Enhancement). 
 
-[**Git**](https://git-scm.com/) regelt dit door version control. Met Git maak je makkelijk een snapshot van je huidige werk, om later (als dat nodig is) een vorige versie terug te kunnen halen.
+### Performance
+Voor performance heeft Jeany caching toegevoegd met de service worker, daarboven op heb ik nog browser caching erbij gedaan.
 
-## GitHub
+[code]
 
-Codeurs die hun projecten openbaar willen maken voor andere, zodat andere codeurs daar op verder kunnen bouwen _(open source)_, gebruiken hier vaak [GitHub](https://github.com/) voor. Op dit platform komen al deze projecten samen, elk in een eigen repository.
+Verder is compression toegevoegd in de app.js
+[code]
 
-## Oefening baart git kunst
+Ook ben ik in Lighthouse gaan kijken wat er allemaal beter kon qua performance. 
+Ik heb daarvoor vooral de afbeeldingen kleiner gemaakt en geoptimaliseerd (compressed & format)
 
-Om Git & Github beter te begrijpen heb ik wat research en oefeningen gedaan:
+[foto's lighthouse]
 
-- [Git Book](https://git-scm.com/book/en/v2)
-- [GitHub Flow](https://guides.github.com/introduction/flow/)
-- [Git course by Katacoda](https://www.katacoda.com/courses/git)
-- [Git tips](https://github.com/git-tips/tips)
-
-## Git strategie
-
-Na deze theorie en oefeningen ben ik tot de volgende **Git strategie** gekomen:
-
-- Ik gebruik Git binnen de terminal van mijn [gekozen text editor][1]: Visual Studio Code
-- Commit omschrijvingen hebben altijd een duidelijk onderwerp en beginnen met een hoofdletter
-- Ik maak voor nu geen branches, aangezien ik alleen aan dezelfde feature zal werken.
-Zodra ik een extra gecompliceerde functie maak zal dit wellicht wel een branch worden
-
-### Stappenplan van versie opslaan
-
-1. Voeg alle veranderingen toe aan de _commit_
-
-    ```git
-    git add .
-    ```
-
-1. Bevestig de _commit_ met een duidelijke beschrijving
-
-    ```git
-    git commit -m "Duidelijke beschrijving"
-    ```
-
-1. Stuur de _commit_ door naar Git
-
-    ```git
-    git push
-    ```
-
-<!-- Links -->
-[1]: https://github.com/jornveltrop/blok-tech/wiki/Text_Editor
+## Dinsdag documentatie-dag
+Uiteraard, ook even de documentatie bijgewerkt.

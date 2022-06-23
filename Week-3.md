@@ -1,50 +1,53 @@
-## Git
+## Design review #1 (Ingehaald)
+Jeany en ik konden allebei niet bij de eerste design review zijn, daarom hebben we deze achteraf in week 3 samen gedaan:
 
-Het tussentijds opslaan van je werk is handig. Designers en codeurs proberen namelijk constant dingen uit. Soms kan dat nog wel eens fout gaan en dan is het fijn om een back-up te hebben.
+Jeany en ik hebben tijdens onze design review kritisch gekeken naar ons ontwerp en hebben op basis daarvan gediscussieerd over verschillende oplossingen voor UI elementen in ons project. Op basis daarvan hebben we taken verdeeld over wie er aan welke feature zal gaan werken.
 
-[**Git**](https://git-scm.com/) regelt dit door version control. Met Git maak je makkelijk een snapshot van je huidige werk, om later (als dat nodig is) een vorige versie terug te kunnen halen.
+Ook hebben we gebrainstormd over een oplossing voor het 3D model. De visualisatie van het gebouw moet namelijk op zoveel mogelijk devices werken.
 
-## GitHub
+## Feedback Femke evalueren
+Jeany en ik hebben samen de feedback van Femke geëvalueerd en hebben dit omgezet naar concrete taken/issues. 
 
-Codeurs die hun projecten openbaar willen maken voor andere, zodat andere codeurs daar op verder kunnen bouwen _(open source)_, gebruiken hier vaak [GitHub](https://github.com/) voor. Op dit platform komen al deze projecten samen, elk in een eigen repository.
+## Mergen 3D model + vormgeving
+Jeany had gewerkt aan een betere versie van het 3D model, deze zijn we vervolgens gaan samenvoegen met de vormgeving, waar ik aan had gewerkt.
 
-## Oefening baart git kunst
+## Stand-up Joost
+Tijdens de stand up met Joost hadden Jeany en ik vragen over hoe we nu het beste Femke haar wensen at betreft de omgeving kunnen verwerken in onze site. 
 
-Om Git & Github beter te begrijpen heb ik wat research en oefeningen gedaan:
+Joost gaf ons toen een paar tips qua technieken. Onder andere: GSAP (Greensock) een lightweight JavaScript animatie library, SVG Viewbox en de Intersection Observer.
 
-- [Git Book](https://git-scm.com/book/en/v2)
-- [GitHub Flow](https://guides.github.com/introduction/flow/)
-- [Git course by Katacoda](https://www.katacoda.com/courses/git)
-- [Git tips](https://github.com/git-tips/tips)
+## Code review #2
+Tijdens de code review met Justus hadden we het vooral over de performance. Door het 3d model wordt de site snel traag, helemaal in Nigeria. Daarom hebben we besloten om het 3D model niet meer op de homepage te doen, maar er een aparte pagina voor te maken.
 
-## Git strategie
+Ook hebben we gepland om de laatste week van de Meesterproef te werken aan performance en accessibility.
 
-Na deze theorie en oefeningen ben ik tot de volgende **Git strategie** gekomen:
+## Design review #2
+Tijdens de design review met Vasilis hebben we gebrainstormd hoe we de introductie van het 3D model zichtbaar kunnen maken. Nu stond er nog een switch knop op de homepage die buiten de stijl viel. Zo kwamen we op een banner die over de foto van het gebouw kan, met tekst als 'View this in 3D'. Dit staat op ons project board, maar zijn nog niet toegekomen om dit uit te werken.
 
-- Ik gebruik Git binnen de terminal van mijn [gekozen text editor][1]: Visual Studio Code
-- Commit omschrijvingen hebben altijd een duidelijk onderwerp en beginnen met een hoofdletter
-- Ik maak voor nu geen branches, aangezien ik alleen aan dezelfde feature zal werken.
-Zodra ik een extra gecompliceerde functie maak zal dit wellicht wel een branch worden
+Ook hebben we het kort gehad over de story pages. Deze hadden Jeany en ik nog totaal niet gestyled, omdat we nog bezig waren met de homepage en gevels pagina. 
+Vasilis merkte op dat het lettertype vooral wat groter mag op de story pagina's.
+Deze story pagina's gaan we volgende week stylen.
 
-### Stappenplan van versie opslaan
+## Homepage upgrade
+Na de stand-up en reviews ben ik hard aan de slag gegaan om een grote slag te slaan op de homepage. Ik had een nieuw idee gekregen voor de homepage die met GSAP (shoutout naar Joost) een betere ervaring zou gaan geven. Hierin zou het gebouw meer tot leven komen en zou, zoals Femke wilde, ook meer omgeving te zien zijn.
 
-1. Voeg alle veranderingen toe aan de _commit_
+Dit is uiteindelijk gelukt. GSAP werkt fijn omdat het snel en logisch te coderen is.
 
-    ```git
-    git add .
-    ```
+[Code]
 
-1. Bevestig de _commit_ met een duidelijke beschrijving
+[Foto/Gifje]
 
-    ```git
-    git commit -m "Duidelijke beschrijving"
-    ```
+## Gevels upgrade
+Ook de gevels heb ik een upgrade gegeven. Je ziet er nu meer op 1 rij op desktop en als je over de gevels heen hovert openen de deuren. Volgende week wil ik achter deze deuren foto's en items van het desbetreffende verhaal toevoegen.
 
-1. Stuur de _commit_ door naar Git
+Door deze animatie worden mensen nieuwsgierig naar meer verhalen doordat ze wellicht benieuwd zijn naar welke items er achter de volgende gevel zit.
 
-    ```git
-    git push
-    ```
+[Code] (moeilijk responsive)
 
-<!-- Links -->
-[1]: https://github.com/jornveltrop/blok-tech/wiki/Text_Editor
+[Foto/Gifje]
+
+## Feedback problemen 
+We zouden deze vrijdag weer een feedback gesprek hebben met Femke, maar doordat ze weer in Nederland is had ze de tijd verkeerd in haar agenda gezet door het tijdverschil. Dus helaas geen feedback gesprek, deze schuift door naar komende maandag, na het maken van een nieuwe afspraak.
+
+## Conclusie week 3
+Na de feedback van Femke uit week 2 zijn we goed verder gegaan. De stand-up en reviews hebben goed geholpen met ideeën en oplossingen te bedenken. Deze oplossingen hebben we vervolgens uitgevoerd, alleen helaas nog niet kunnen testen. Dat komt maandag.

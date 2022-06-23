@@ -55,6 +55,8 @@ Het inrichten van de content ging na wat overleg met Joost erg goed. Zo heb ik d
 * Header image ~ *type: Image*
 * Content ~ *type: Rich Text*
 
+[Prismic fotos]
+
 
 ### API probleempje
 
