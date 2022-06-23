@@ -305,7 +305,7 @@ The windows are made using different layers of photo's on top of each other. The
 
 The animating of the windows is also done by using CSS:
 
-https://user-images.githubusercontent.com/44086608/175312353-c3845740-8ece-4dbc-b1e5-1ecdd3d4ed38.mp4
+![Gevels](https://user-images.githubusercontent.com/74248007/175388247-03fcdf3d-c6b9-4377-885e-6df3cb5475fa.gif)
 
 ```css
 li:hover .window_L {
