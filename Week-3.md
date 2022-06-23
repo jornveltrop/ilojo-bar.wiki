@@ -33,7 +33,8 @@ Na de stand-up en reviews ben ik hard aan de slag gegaan om een grote slag te sl
 
 Dit is uiteindelijk gelukt. GSAP werkt fijn omdat het snel en logisch te coderen is.
 
-![Video home](./images/home_video.mp4)
+![Video home](https://user-images.githubusercontent.com/74248007/175386693-671e1894-97b8-4f8a-84f5-3a2676842739.mp4)
+
 
 
 ```javascript
