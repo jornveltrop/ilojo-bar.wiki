@@ -10,7 +10,8 @@ In de sidebar hier rechts kun je navigeren naar elk onderdeel van deze documenta
 
 <br>
 Vragen? Of een goed idee? Stuur gerust een mail naar: jorn1veltrop@gmail.com of maak een 
-[issue](https://github.com/jornveltrop/ilojo-bar/issues) aan. 
+
+[Issue](https://github.com/jornveltrop/ilojo-bar/issues) aan. 
 
 ---
 
