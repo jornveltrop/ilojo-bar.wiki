@@ -28,12 +28,17 @@ Ook ben ik in Lighthouse gaan kijken wat er allemaal beter kon qua performance.
 Ik heb daarvoor vooral de afbeeldingen kleiner gemaakt en geoptimaliseerd (compressed & format)
 
 **Before**
+
 <img src="./images/pf_before.png" width="20%" >
+
 <img src="./images/pf_before_2.png" width="50%" >
+
 <img src="./images/pf_before_3.png" width="50%" >
 
 **After**
+
 <img src="./images/pf.png" width="70%" >
+
 <img src="./images/pf_2.png" width="70%" >
 
 ### Progressive Enhancement
