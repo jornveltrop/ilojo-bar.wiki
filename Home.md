@@ -9,7 +9,8 @@ Ik heb samen met @JeanyDeVries gewerkt aan het project [Ilojo Bar](https://githu
 In de sidebar hier rechts kun je navigeren naar elk onderdeel van deze documentatie. 
 
 <br>
-Vragen? Of een goed idee? Stuur gerust een mail naar: jorn1veltrop@gmail.com of maak een [issue](https://github.com/jornveltrop/ilojo-bar/issues) aan. 
+Vragen? Of een goed idee? Stuur gerust een mail naar: jorn1veltrop@gmail.com of maak een 
+[issue](https://github.com/jornveltrop/ilojo-bar/issues) aan. 
 
 ---
 
