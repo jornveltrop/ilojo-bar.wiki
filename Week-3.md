@@ -33,7 +33,7 @@ Na de stand-up en reviews ben ik hard aan de slag gegaan om een grote slag te sl
 
 Dit is uiteindelijk gelukt. GSAP werkt fijn omdat het snel en logisch te coderen is.
 
-![Home](https://user-images.githubusercontent.com/74248007/175386693-671e1894-97b8-4f8a-84f5-3a2676842739.mp4)
+![Home](./images/home.gif)
 
 
 ```javascript
@@ -68,7 +68,7 @@ Ook de gevels heb ik een upgrade gegeven. Je ziet er nu meer op 1 rij op desktop
 
 Door deze animatie worden mensen nieuwsgierig naar meer verhalen doordat ze wellicht benieuwd zijn naar welke items er achter de volgende gevel zit.
 
-![Gevels](https://user-images.githubusercontent.com/44086608/175312353-c3845740-8ece-4dbc-b1e5-1ecdd3d4ed38.mp4)
+![Gevels](https://user-images.githubusercontent.com/74248007/175388247-03fcdf3d-c6b9-4377-885e-6df3cb5475fa.gif)
 
 **HTML**
 
