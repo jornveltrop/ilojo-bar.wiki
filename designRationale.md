@@ -164,7 +164,7 @@ scrollTL
 ### 3D model with Three.js
 Legacy wanted a visualisation of the building of how it used to be. A great way to show the building was in a 3D visualisation on the web. 
 
-https://user-images.githubusercontent.com/44086608/175312264-f1d37e1c-3f4b-4a96-9e66-362cc8ba7de1.mp4
+![3d model](https://user-images.githubusercontent.com/74248007/175387780-ba8ecb1f-75a1-4daa-875f-20d0b48701a3.gif)
 
 We used Three.js to load in our 3D model on the web. To use Three.js we first imported it to the project with npm install, plus we added modules to our static folder (Three.js works client side). 
 
