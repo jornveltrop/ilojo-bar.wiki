@@ -80,7 +80,7 @@ The problem Legacy is struggling with, is the remambrance of Ilojo bar. It has b
  
 You can look at our final product using this link:
 
-### [Ilojo Bar live demo]()
+### [Ilojo Bar live demo](https://ilojo-bar.herokuapp.com/)
  
 <img src="https://user-images.githubusercontent.com/44086608/175311012-25f9715e-c25b-4858-a1e6-6525277077e5.png" width="500"/>
 <img src="https://user-images.githubusercontent.com/44086608/175311129-5ab3a7b3-9bf3-4172-8d5b-fc4bdf80ba4b.png" width="500"/>
