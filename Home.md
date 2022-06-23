@@ -2,7 +2,7 @@
 
 👋
 
-In deze Wiki documenteer ik de Product Biografie van mijn project voor de Meesterproef van de Minor Web! Welkom!
+In deze Wiki documenteer ik de Design Rationale, Product Biografie en mijn reflectie van mijn project voor de Meesterproef van de Minor Web, Welkom!
 
 Ik heb samen met @JeanyDeVries gewerkt aan het project [Ilojo Bar](https://github.com/cmda-minor-web-cases/ilojo-bar)
 

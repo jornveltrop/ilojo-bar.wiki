@@ -191,6 +191,7 @@ fbxLoader.load(
 
 After that we wanted some animation. We simply rotated the y rotation of the object in the animate function. We only wanted to users to be able to grab the model and turn it horizontally. So we added orbitcontrols and disabled vertical movement and zooming. 
 ```javascript
+
     //disable vertical movement plus zooming
     controls.minPolarAngle = Math.PI/2;
     controls.maxPolarAngle = Math.PI/2;

@@ -55,7 +55,7 @@ Het inrichten van de content ging na wat overleg met Joost erg goed. Zo heb ik d
 * Header image ~ *type: Image*
 * Content ~ *type: Rich Text*
 
-[Prismic fotos]
+<img src="https://user-images.githubusercontent.com/44086608/175304914-a0231494-152c-46f4-9054-70364c3b7c39.png" width="70%"/>      
 
 
 ### API probleempje

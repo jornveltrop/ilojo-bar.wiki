@@ -33,18 +33,144 @@ Na de stand-up en reviews ben ik hard aan de slag gegaan om een grote slag te sl
 
 Dit is uiteindelijk gelukt. GSAP werkt fijn omdat het snel en logisch te coderen is.
 
-[Code]
+![Video home](./images/home_video.mp4)
 
-[Foto/Gifje]
+
+```javascript
+let scrollTL = gsap.timeline({
+    scrollTrigger: {
+      trigger: '.img_cont',
+      start: 'top top',
+      end: 'bottom top',
+      scrub: 1,
+      pin: true,
+      snap: 1
+    }
+});
+
+scrollTL
+ .fromTo('.scroll_btn', {opacity: 1, duration: .3}, {opacity: 0} )
+ .from('.scroll_cont', {scale: 1},'<')
+ .fromTo('#color_building', {opacity: 0}, {opacity: 1},'<')
+ .fromTo('#background', {opacity: 1}, {opacity: 0},'-=50%')
+ .fromTo('#overlay', {opacity: 1, scale: 1}, {opacity: 0, scale: 1.05}, '<25%')
+ .fromTo('.discover_cont',{opacity: 0, zIndex: 0, scale: 0.9, rotation:-3}, {opacity: 1, zIndex: 2, scale: 1, rotation:0}, '<')
+ .from('.see_model_cont',{ translateX: "100%", opacity: "0"}, '<')
+ .addLabel('end')
+
+
+```
+
+
 
 ## Gevels upgrade
 Ook de gevels heb ik een upgrade gegeven. Je ziet er nu meer op 1 rij op desktop en als je over de gevels heen hovert openen de deuren. Volgende week wil ik achter deze deuren foto's en items van het desbetreffende verhaal toevoegen.
 
 Door deze animatie worden mensen nieuwsgierig naar meer verhalen doordat ze wellicht benieuwd zijn naar welke items er achter de volgende gevel zit.
 
-[Code] (moeilijk responsive)
+![Gevels](https://user-images.githubusercontent.com/44086608/175312353-c3845740-8ece-4dbc-b1e5-1ecdd3d4ed38.mp4)
 
-[Foto/Gifje]
+**HTML**
+
+```ejs
+<ol class="storiesList">
+    <% discoverList.forEach(story => { %>
+        <li class="in-view"> 
+            <div class="window_wrap">
+                <div class="window_img_cont">
+                    <div class="window_img_inner">
+                        <img src="<%- story.collage_image.url %>" alt="<%- story.collage_image.alt %>" loading="lazy" width="350px" height="300px">
+                    </div>
+                </div>
+                <img class="window door window_L" srcset="/images/window_L.webp" src="/images/window_L.png" alt="window left side Ilojo bar" width="354px" height="525px" draggable="false" />
+                <img class="window door window_R" srcset="/images/window_R.webp" src="/images/window_R.png" alt="window right side Ilojo bar" width="354px" height="525px" draggable="false"/>
+                <img class="window window_bg" srcset="/images/window_bg.webp" src="/images/window_bg.png" alt="window Ilojo bar" width="354px" height="525px" draggable="false" />
+            </div>
+            <h3><%- story.title %></h3>
+            <a href="<%- story.url %>" aria-label="<%- story.title %>" class="btn_a">Discover</a>
+        </li>
+   <% }); %>
+</ol>
+```
+
+**CSS**
+
+```css
+.discover li {
+    scroll-snap-align: center;
+    height: 100%;
+    display: flex;
+    color: var(--light);
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding-top: .5em;
+}
+
+.discover li .window_wrap {
+    height: 60vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.discover li img {
+    object-fit: contain;
+    height: 90%;
+    width: auto;
+}
+
+.window {
+    position: absolute;
+}
+
+.door {
+    z-index: 2;
+    transition: transform 1s ease, filter 1s ease;
+}
+
+.window_L {
+    transform-origin: 16.28%;
+}
+
+.window_R {
+    transform-origin: 86.04%;
+}
+
+.window_bg {
+    -webkit-filter: drop-shadow(0px 0px 10px rgba(0,0,0,.4));
+    filter: drop-shadow(0px 0px 10px rgba(0,0,0,.4));
+}
+
+.window_img_cont {
+    height: 90%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+
+    mask-image: url(/images/windows.webp);
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: bottom;
+    -webkit-mask-image: url(/images/windows.webp);
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: bottom;
+}
+
+.window_img_inner {
+    height: 56%;
+    width: 39vh;
+    -webkit-filter: drop-shadow(0px 0px 10px rgba(0,0,0,.4));
+    filter: drop-shadow(0px 0px 10px rgba(0,0,0,.4));
+}
+
+.discover .window_img_inner > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+```
 
 ## Feedback problemen 
 We zouden deze vrijdag weer een feedback gesprek hebben met Femke, maar doordat ze weer in Nederland is had ze de tijd verkeerd in haar agenda gezet door het tijdverschil. Dus helaas geen feedback gesprek, deze schuift door naar komende maandag, na het maken van een nieuwe afspraak.

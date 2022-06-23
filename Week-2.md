@@ -8,7 +8,32 @@ Na de stand-up probeerde ik nogmaals de API werkend te krijgen. Nogmaals de uitl
 
 Vervolgens kon ik de server & templating code schrijven, zodat alle routes de juiste data binnen kregen.
 
-[Code prismic]
+```javascript
+app.get('/discover/:id', async (req, res) => {
+    let stories = await client.getAllByType('story', {
+        orderings: {
+          field: 'my.story.id',
+          direction: 'asc'
+        }
+      })
+
+    let uid = req.params.id
+    let story = await client.getByUID('story', uid)
+    let storyData = story.data
+    let alineas = storyData.body[0].items
+    let id = storyData.id - 1;
+
+    let previous = getPreviousStory(id, stories);
+    let next = getNextStory(id, stories);
+
+    res.render('story', { 
+        storyData,
+        alineas,
+        previous,
+        next
+    })
+})
+``` 
 
 ### Templating engine
 Helaas moest ik concluderen dat Handlebars als templating engine niet goed combineert met Prismic. Ik heb daarom, na het mergen met Jeany haar code, Handlebars vervangen met EJS. 
@@ -30,13 +55,15 @@ Ook hebben we het in deze code review gehad over het eerst prototypen en daarmee
 Zo gaan wij voor een opt in systeem voor het 3D model, door de kosten en de zwaarte voor de telefoons in Nigeria. 
 
 ## Design
-Ik heb deze week ook gewerkt aan het design van de site. De Ilojo bar is een gebouw in Braziliaanse stijl en gebouwd door terug gekeerde tot slaaf gemaakten uit Zuid Amerika. Ik heb daarom het design geinspireert op Zuid Amerikaanse stijl.
+Ik heb deze week ook gewerkt aan het design van de site. De Ilojo bar is een gebouw in Braziliaanse stijl en gebouwd door terug gekeerde tot slaaf gemaakten uit Zuid Amerika. Ik heb daarom het design geïnspireert op Zuid Amerikaanse stijl.
 
 [Bronnen voor deze stijl staan in een Github issue](https://github.com/JeanyDeVries/ilojo-bar/issues/42)
 
 Aan de hand van deze stijl heb ik de eerste versie gemaakt:
 
-[Foto's]
+<img src="./images/week2.1.png" width="70%" >
+
+<img src="./images/gevel.png" width="70%" >
 
 ## Feedbackgesprek Femke #1
 Deze vrijdag was het tijd voor het eerste feedback gesprek. We hebben haar versie 1 van ons prototype laten zien. Ze vond de stijl erg mooi aansluiten bij de Ilojo bar. Zij kwam in de briefing zelf met het idee om per gevel een verhaal aan te hangen. Dit hebben we uitgewerkt en vond ze erg sterk. 

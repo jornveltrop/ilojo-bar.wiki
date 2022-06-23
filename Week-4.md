@@ -37,17 +37,18 @@ Deze week hebben we vooral kleine wijzegingen en extra's toegevoegd aan het proj
 ### Titels stories
 De titels van de stories hebben we van boven de gevel, naar onder de gevel verplaatst. Deze staan dan iets dichter bij de 'Discover' knop.
 
-[foto]
+<img src="./images/titel.png" width="70%" >
 
 ### Foto's in gevel
 De foto's staan nu in de gevel vanuit Prismic
 
-[foto]
+
+<img src="./images/titel.png" width="70%" >
 
 ### Button 3D model
 Op de homepagina heb ik een button toegevoegd die doorlinkt naar de 3D model pagina.
 
-[foto]
+<img src="./images/show3d.png" width="20%" >
 
 
 ## Conclusie week 4
