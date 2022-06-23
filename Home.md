@@ -1,4 +1,4 @@
-# <img src="images/wiki-header.png" width="100%" alt="banner">
+![Banner Ilojo Bar](https://user-images.githubusercontent.com/74248007/175300137-1d406f5c-963d-4eb5-9f68-42d601644fa2.jpg)
 
 👋
 
